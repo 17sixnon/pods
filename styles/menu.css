@@ -1,0 +1,84 @@
+#menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+#Produtos {
+    width: 100%;    
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin: 34px;
+}
+
+.Produto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+    gap: 18px;
+    width: 25%;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0px 0px 10px 2px rgb(0, 0, 0, 0.5);
+    position: relative;
+    overflow: hidden;
+}
+
+.Produto-icons {
+    position: absolute;
+    background-color: rgb(160, 214, 33);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.563rem;
+    color: #fff;
+    width: 70px;
+    height: 70px;
+    right: -10px;
+    top:  -10px;
+    border-radius: 0px 37.5px 0px 42.5px;
+}
+
+.Produto-description {
+    color: #0b66bbf1;
+    text-align: center;
+}
+
+.Produtos-price {
+    display: flex;
+    text-align: center;
+    gap: 20px;
+}   
+
+@media screen and (max-width: 1170px) {
+    #Produtos{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .Produto {
+        width: calc(50% - 12px);
+    }
+}
+
+@media screen and (max-width: 590px){
+        .Produto {
+        width: calc(100% - 12px);
+    }
+
+    #menu .section-subtitle {
+        text-align: center;
+    }
+}
+
+
+
+.Produto-image {
+    height: 300px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 10px 2px rgb(0, 0, 0, 0.5);
+}
